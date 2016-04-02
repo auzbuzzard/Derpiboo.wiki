@@ -1,1 +1,1 @@
-Welcome to the project-derpi wiki!
+Hello. I'm replacing this repo with the newer [Derpiboo-Android](https://github.com/auzbuzzard/Derpiboo-Android) repo, which is what this one was originally for but now for android. I'm thinking of making the android one first since derpibooru is powered by 3rd party content, it should be easier to get the code up and running on the Play Store than submitting it for review on iOS App Store. Though, I am thinking of creating the iOS version eventually, after the Android version.
